@@ -34,3 +34,6 @@ Yapay zeka destekli bu yaklaşım, veri odaklı karar alma süreçlerini güçle
 
 Bu README dosyasını yeni oluşturduğunuz deponuzda profilinize sabitleyerek projenizi sergileyebilirsiniz.
 # zumra-s-first-website
+## Yeni Bölüm Başlığı
+
+Buraya yeni bölüm içeriğinizi yazabilirsiniz.
